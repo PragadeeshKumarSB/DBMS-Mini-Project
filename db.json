@@ -1,0 +1,193 @@
+{
+  "users": [
+    {
+      "id": 1775572158414,
+      "name": "Pragadeesh Kumar",
+      "email": "sbpragadeesh6@gmail.com",
+      "password": "$2a$12$VVflGdFzFIURzZgeGY5QHOjpo1jZhxHCzy6mfCi2v4OCUH5OtP05m",
+      "role": "staff",
+      "created_at": "2026-04-07T14:29:18.414Z",
+      "last_login": "2026-04-07T14:33:20.773Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Computer Science & Engineering",
+      "code": "CSE",
+      "head": "Dr. Rajesh Kumar"
+    },
+    {
+      "id": 2,
+      "name": "Electronics & Communication",
+      "code": "ECE",
+      "head": "Dr. Priya Sharma"
+    },
+    {
+      "id": 3,
+      "name": "Mechanical Engineering",
+      "code": "MECH",
+      "head": "Dr. Arun Patel"
+    },
+    {
+      "id": 4,
+      "name": "Civil Engineering",
+      "code": "CIVIL",
+      "head": "Dr. Sunita Verma"
+    },
+    {
+      "id": 5,
+      "name": "Information Technology",
+      "code": "IT",
+      "head": "Dr. Karthik Nair"
+    },
+    {
+      "id": 6,
+      "name": "Electrical Engineering",
+      "code": "EEE",
+      "head": "Dr. Meera Iyer"
+    },
+    {
+      "id": 7,
+      "name": "Biomedical Engineering",
+      "code": "BME",
+      "head": "Dr. Ravi Chandran"
+    },
+    {
+      "id": 8,
+      "name": "Data Science",
+      "code": "DS",
+      "head": "Dr. Ananya Krishnan"
+    }
+  ],
+  "students": [
+    {
+      "first_name": "Saveetha",
+      "last_name": "Venkat",
+      "email": "saveetha@gmail.com",
+      "phone": "9822525648",
+      "date_of_birth": "2006-06-19",
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "No: 70, Kamarasar Street, Thirutani, Tamilnadu",
+      "department": "Computer Science & Engineering",
+      "department_id": "1",
+      "year": 2,
+      "semester": 4,
+      "gpa": 10,
+      "status": "Active",
+      "admission_date": "2024-08-19",
+      "guardian_name": "Venkat",
+      "guardian_phone": "6154893257",
+      "id": 3,
+      "student_id": "STU2026003",
+      "created_at": "2026-04-07T14:32:02.015Z"
+    },
+    {
+      "id": 2,
+      "student_id": "STU2024002",
+      "first_name": "Priya",
+      "last_name": "Nair",
+      "email": "priya.nair@student.edu",
+      "phone": "9876543211",
+      "date_of_birth": "2003-08-22",
+      "gender": "Female",
+      "department_id": 1,
+      "department": "Computer Science & Engineering",
+      "year": 2,
+      "semester": 3,
+      "gpa": 9.1,
+      "status": "Active",
+      "blood_group": "O+",
+      "guardian_name": "Suresh Nair",
+      "guardian_phone": "9876543201",
+      "address": "15 Anna Nagar, Chennai",
+      "admission_date": "2024-04-07",
+      "created_at": "2026-04-07T14:26:16.880Z"
+    },
+    {
+      "id": 1,
+      "student_id": "STU2024001",
+      "first_name": "Arjun",
+      "last_name": "Mehta",
+      "email": "arjun.mehta@student.edu",
+      "phone": "9876543210",
+      "date_of_birth": "2003-05-15",
+      "gender": "Male",
+      "department_id": 1,
+      "department": "Computer Science & Engineering",
+      "year": 2,
+      "semester": 3,
+      "gpa": 8.7,
+      "status": "Active",
+      "blood_group": "B+",
+      "guardian_name": "Rajesh Mehta",
+      "guardian_phone": "9876543200",
+      "address": "42 MG Road, Bangalore",
+      "admission_date": "2024-04-07",
+      "created_at": "2026-04-07T14:26:16.878Z"
+    },
+    {
+      "first_name": "Susithra",
+      "last_name": "Devi",
+      "email": "susi@gmail.com",
+      "phone": "6547892546",
+      "date_of_birth": "2004-10-30",
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "No: 50, MKB Nagar, Chennai",
+      "department": "Information Technology",
+      "department_id": "5",
+      "year": 4,
+      "semester": 8,
+      "gpa": 9,
+      "status": "Active",
+      "admission_date": "2022-06-24",
+      "guardian_name": "Balaji",
+      "guardian_phone": "6321558995",
+      "id": 4,
+      "student_id": "STU2026004",
+      "created_at": "2026-04-07T14:35:51.851Z"
+    }
+  ],
+  "courses": [],
+  "enrollments": [],
+  "activity_log": [
+    {
+      "id": 1775572400782,
+      "user_id": 1775572158414,
+      "user_name": "Pragadeesh Kumar",
+      "action": "LOGIN",
+      "target": "User",
+      "details": "Login: Pragadeesh Kumar",
+      "timestamp": "2026-04-07T14:33:20.782Z"
+    },
+    {
+      "id": 1775572322018,
+      "user_id": 1775572158414,
+      "user_name": "sbpragadeesh6@gmail.com",
+      "action": "CREATE",
+      "target": "Student",
+      "details": "Added student: Saveetha Venkat",
+      "timestamp": "2026-04-07T14:32:02.018Z"
+    },
+    {
+      "id": 1775572158462,
+      "user_id": 1775572158414,
+      "user_name": "Pragadeesh Kumar",
+      "action": "REGISTER",
+      "target": "User",
+      "details": "New admin registered: Pragadeesh Kumar",
+      "timestamp": "2026-04-07T14:29:18.461Z"
+    },
+    {
+      "id": 1775572551854,
+      "user_id": 1775572158414,
+      "user_name": "sbpragadeesh6@gmail.com",
+      "action": "CREATE",
+      "target": "Student",
+      "details": "Added student: Susithra Devi",
+      "timestamp": "2026-04-07T14:35:51.854Z"
+    }
+  ]
+}
