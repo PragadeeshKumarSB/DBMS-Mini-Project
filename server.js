@@ -23,10 +23,21 @@ app.get('/add-student', (req, res) => res.sendFile(path.join(__dirname, 'public'
 app.get('/profile', (req, res) => res.sendFile(path.join(__dirname, 'public', 'profile.html')));
 
 // 404 fallback
-app.use((req, res) => res.status(404).json({ message: 'Route not found' }));
-
-app.listen(PORT, () => {
-  console.log(`\n🎓 SIMS Server running at http://localhost:${PORT}`);
-  console.log(`📊 Dashboard: http://localhost:${PORT}/dashboard`);
-  console.log(`👥 Students:  http://localhost:${PORT}/students\n`);
+app.get('*', (req, res) => {
+  if (req.path.startsWith('/api/')) {
+    return res.status(404).json({ message: 'API Route not found' });
+  }
+  res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
+
+// Start server locally (only when not on Vercel)
+if (process.env.NODE_ENV !== 'production' || !process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`\n🎓 SIMS Server running at http://localhost:${PORT}`);
+    console.log(`📊 Dashboard: http://localhost:${PORT}/dashboard`);
+    console.log(`👥 Students:  http://localhost:${PORT}/students\n`);
+  });
+}
+
+// Export for Vercel
+module.exports = app;

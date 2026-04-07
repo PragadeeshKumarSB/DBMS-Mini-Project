@@ -1,11 +1,30 @@
 const low = require('lowdb');
 const FileSync = require('lowdb/adapters/FileSync');
 const path = require('path');
+const os = require('os');
+const fs = require('fs');
 
-const adapter = new FileSync(path.join(__dirname, 'db.json'));
+/**
+ * DBMS Database Emulation (Pure-JS for max compatibility)
+ * On Vercel, the filesystem is read-only except for /tmp.
+ * This logic handles storage path switching and initialization.
+ */
+
+// Deployment target detection
+const isVercel = process.env.VERCEL === '1';
+const dbPath = isVercel 
+  ? path.join(os.tmpdir(), 'db.json') 
+  : path.join(__dirname, 'db.json');
+
+// Initialize with defaults if file doesn't exist (crucial for /tmp)
+if (isVercel && !fs.existsSync(dbPath)) {
+  fs.writeFileSync(dbPath, JSON.stringify({}));
+}
+
+const adapter = new FileSync(dbPath);
 const db = low(adapter);
 
-// Ensure default structure
+// Initial Student Data Schema
 db.defaults({
   users: [],
   departments: [
